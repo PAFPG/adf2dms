@@ -1,0 +1,30 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# ADF2DMS - ZeeWolf
+bulk
+build/releases
+build/*.dms
+build/*.adf
+build/*.exe
+build/*.log
+build/*.obj
+build/*.pdb
+*.pdb
+memwatch.log
+build/clang-msvc
+/build/linux*/
+src/adf2dms_build_info.h
+dist/
+scripts/tmp/
